@@ -10,7 +10,7 @@ public class App {
 
         System.out.println("Welcome to DevOps Training");
 
-        System.out.println("Java Maven Build for pipeline");
+        System.out.println(" Maven Build for pipeline");
 
         int result = add(10, 20);
 
